@@ -1,0 +1,9 @@
+
+# SecurePass dependencies
+
+# Python 3.9 or newer recommended
+# tkinter - Python standard library
+# sqlite3 - Python standard library
+# hashlib - Python standard library
+# secrets - Python standard library
+# re - Python standard library

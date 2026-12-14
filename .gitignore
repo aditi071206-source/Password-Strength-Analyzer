@@ -1,0 +1,8 @@
+
+__pycache__/
+*.pyc
+password_history.db
+*.db
+.venv/
+venv/
+.vscode/
